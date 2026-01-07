@@ -44,4 +44,4 @@ This task provides practical exposure to RESTful services, HTTP communication, a
 
 ## Output
 
-(Output screenshot is attached below)
+<img width="1905" height="1011" alt="Image" src="https://github.com/user-attachments/assets/c37c72d6-f2a6-4d99-b877-8c1fc6e7713a" />
